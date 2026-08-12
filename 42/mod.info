@@ -1,0 +1,8 @@
+name=Re:UI Showcase
+id=ReUIShowcase
+description=Official showcase application for the Re:UI framework — the reference example of how every Re:UI application should look and behave.
+poster=poster.png
+icon=icon.png
+modversion=0.1.0
+pzversion=42
+require=ReUI
